@@ -40,8 +40,7 @@ PredictIQ uses supervised machine learning techniques to identify customers like
 3. Data Cleaning & Feature Engineering  
 4. Model Training & Evaluation  
 5. Model Selection based on performance metrics  
-6. Deployment using Streamlit  
-7. Real-time Prediction Interface  
+6. Real-time Prediction Interface  
 
 ---
 
